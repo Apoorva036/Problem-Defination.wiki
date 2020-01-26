@@ -21,4 +21,46 @@
 |Observations from surveys|Requirements|
 |--------|-------|
 |1.Weight of machine|It should be easy to carry and transportable|
-|2.No of operations|The machine should work fine 
+|2.No of operations|The machine should work fine till the tape gets over|
+|3.Cost|Machine should be built with minimum budget|
+|4.Materials to be used|Materials used to build ,must be non toxic and light weight|
+## 1.3 Identifying Client's Objectives
+Step 1:Prepare a list of deign objectives
+
+|1|Machine should be semi-automatic|
+|-------|-------|
+|2|Size of the machine should be small|
+|3|Machine should be portable|
+|4|Should use battery to run the machine|
+|5|A stainless steel blade should be used to cut the tape|
+|6|Fibre should be used to make machine|
+
+***Problem definition version 1.1***:-Design a semi-automatic tape dispenser machine ,which is able to accurate tape dispenser process,it should be portable and user friendly.
+
+## 1.4 Identify constraints 
+
+Step 1:Prepare a list of design constraints 
+
+|Sl.No|Constraints |
+|-------|-------|
+|01|Machine should dispense 5 cm tape everytime|
+|02|Size of the tape to be used is 5 cm radius|
+|03|Thickness of the tape should be 2 cm|
+|04|Machine should be modled within Rs.1500|
+
+***Problem definition version 1.2***:- Design a semi-automatic tape dispenser machine,which is able to accurate tape dispenser process,it should be portable and user friendly.Machine should dispense 5 cm tape everytime. Size of the tape to be  used is 5 cm radius.Thickness of the tape should be 2 cm.Machine should be modled within Rs.1500 .
+
+### 1.5 Establish Functions 
+
+Step 1: Prepare  a list of design functions
+
+|Sl.No|Functions|
+|------|------|
+|01|Machine should dispense the tape|
+|02|It should pull the tape forward|
+|03|It is used in marketing|
+|04|It should detect and tell when the tape is going to end.|
+
+***Problem definition version 1.3***:- Design a semi-automatic tape dispenser machine ,which is able to accurate tape dispenser process,it should be portable and user friendly.Machine should dispense 5 cm tape everytime. Size of the tape to be  used is 5 cm radius.Thickness of the tape should be 2 cm.Machine should be modled within Rs.1500 .Machine should dispense the tape according to users requirement.It should pull the tape forward.It is used in marketing .It should detect and tell 
+when the tape is going to end.
+
