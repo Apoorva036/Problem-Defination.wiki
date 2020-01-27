@@ -1,7 +1,6 @@
 # 1.Problem Defination
 
-**Need Statement**: Design a semi automatic tape despensing machine which should be of small size, portable, runs on battery, is made of fiber, has stainless steel blade.It should fit in 5 cm radius of tape of width 2cm. The budget estimated should be below Rs.3000. It should also detect and tell when the tape is going to end.
-
+**Need Statement**: Cutting the cellophane or band aid tape is the most cumbersome activity if needed to be done for many times.The gift wrapping or band aid wrapping becomes considerably easier if we have an automatic tape dispenser machine.
 ## 1.1 Questions And Answers
 
 |Questions|Answer|Objective/Function/Constraint|
